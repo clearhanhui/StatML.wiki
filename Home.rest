@@ -3,3 +3,6 @@ Formulas test:
 $$
 a_1 = 1
 $$
+
+.. math::
+    a_1 = 1
